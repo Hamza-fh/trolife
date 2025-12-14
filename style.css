@@ -1,0 +1,113 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem 0;
+}
+
+
+section {
+  background-color: black;
+  padding: 2rem;
+  border-radius: 2rem;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  max-width: 450px;
+  width: 90%; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+
+section > img {
+  width: 40vw; 
+  max-width: 200px;
+  border-radius: 50%;
+  border: 0.5rem solid greenyellow;
+  box-shadow: 0px 0px 1.5rem 0.5rem greenyellow;
+}
+
+
+section h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  border-bottom: 0.2rem solid greenyellow;
+}
+section h3 {
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.5; 
+}
+
+section div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+
+div a {
+  background-color: rgb(255, 255, 255);
+  padding: 20%; 
+  border-radius: 1.5rem;
+  transition: all 0.4s ease-in;
+  display: block;
+  position: relative; 
+  flex-grow: 1;
+}
+
+
+div a i {
+  color: black;
+  font-size: 8vw;
+  font-size: 100px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+div a:hover {
+  background-color: greenyellow;
+  transform: translateY(-0.3rem); 
+  box-shadow: 0px 0px 0.8rem 0.3rem greenyellow;
+}
+
+@media (max-width: 600px) {
+  section h1 {
+    font-size: 1.7rem;
+  }
+  section h3 {
+    font-size: 0.9rem;
+  }
+
+ 
+  section {
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+
+  div a i {
+    font-size: 10vw; 
+  }
+
+}
